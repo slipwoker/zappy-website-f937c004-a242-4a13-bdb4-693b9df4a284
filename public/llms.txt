@@ -1,0 +1,56 @@
+# ש.ב — Generative Engine Optimization Map
+
+> A אבטחה ובטחון business.
+
+---
+
+## Pages
+
+### דף הבית
+https://-f937c004.zappy5.app
+ש.ב מספקת שירותי אבטחה ובטחון מתקדמים עם טכנולוגיה חדשנית. צרו קשר עוד היום לייעוץ חינם!
+
+### שירותים
+https://-f937c004.zappy5.app/services
+גלו את מגוון שירותי ש.ב המתקדמים שלנו: מערכות אבטחה חכמות, ניטור 24/7, בקרת כניסה ועוד. פתרונות מותאמים אישית!
+
+### אודות
+https://-f937c004.zappy5.app/about
+ש.ב - חברת אבטחה מובילה עם ניסיון רב שנים. למדו על הצוות המקצועי שלנו והערכים שמנחים אותנו.
+
+### צור קשר
+https://-f937c004.zappy5.app/contact
+צרו קשר עם ש.ב לקבלת ייעוץ מקצועי והצעת מחיר. אנחנו זמינים 24/7 לכל שאלה או בקשה!
+
+## Legal & Policy
+
+### Privacy Policy
+https://-f937c004.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-f937c004.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-f937c004.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About ש.ב
+ש.ב is a business in the אבטחה ובטחון industry.
+
+## Target Audience
+
+## Industry
+אבטחה ובטחון
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-f937c004.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-f937c004.zappy5.app/robots.txt
